@@ -48,7 +48,7 @@ export default function About() {
 
             <div className="grid sm:grid-cols-3 gap-4 pt-4">
               <div className="p-5 rounded-2xl bg-white border-2 border-ink/10 hover:border-electric transition-colors group">
-                <div className="text-4xl font-display font-bold text-gradient">5+</div>
+                <div className="text-4xl font-display font-bold text-gradient">4+</div>
                 <div className="text-sm text-ink/60 mt-1">Années d'expérience</div>
               </div>
               <div className="p-5 rounded-2xl bg-white border-2 border-ink/10 hover:border-coral transition-colors group">

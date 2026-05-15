@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Mail, Phone, MapPin, ArrowUpRight, Download } from 'lucide-react'
+import { Mail, Phone, MapPin, ArrowUpRight, Download, Linkedin, Github } from 'lucide-react'
 import { profile } from '../data'
 
 export default function Contact() {
@@ -28,6 +28,7 @@ export default function Contact() {
           </p>
         </motion.div>
 
+        {/* Email géant CTA */}
         <motion.a
           href={`mailto:${profile.email}`}
           initial={{ opacity: 0, scale: 0.9 }}
@@ -48,8 +49,9 @@ export default function Contact() {
           </div>
         </motion.a>
 
-        {/* Infos contact */}
-        <div className="grid md:grid-cols-3 gap-4 max-w-3xl mx-auto">
+        {/* Infos contact — 2 lignes de 3 cards */}
+        <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4 max-w-3xl mx-auto">
+          {/* Téléphone */}
           <motion.a
             href={`tel:${profile.phone.replace(/\s/g, '')}`}
             initial={{ opacity: 0, y: 20 }}
@@ -60,9 +62,10 @@ export default function Contact() {
           >
             <Phone size={18} className="text-electric mb-3" />
             <div className="text-xs font-mono text-cream/50 mb-1">TÉLÉPHONE</div>
-            <div className="font-medium">{profile.phone}</div>
+            <div className="font-medium text-sm">{profile.phone}</div>
           </motion.a>
 
+          {/* Localisation */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -72,9 +75,10 @@ export default function Contact() {
           >
             <MapPin size={18} className="text-coral mb-3" />
             <div className="text-xs font-mono text-cream/50 mb-1">LOCALISATION</div>
-            <div className="font-medium">{profile.location}</div>
+            <div className="font-medium text-sm">{profile.location}</div>
           </motion.div>
 
+          {/* Email */}
           <motion.a
             href={`mailto:${profile.email}`}
             initial={{ opacity: 0, y: 20 }}
@@ -87,25 +91,54 @@ export default function Contact() {
             <div className="text-xs font-mono text-cream/50 mb-1">EMAIL</div>
             <div className="font-medium truncate text-sm">{profile.email}</div>
           </motion.a>
-        </div>
 
-        {/* CV download */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.5 }}
-          className="flex justify-center mt-12"
-        >
-          <a
+          {/* LinkedIn */}
+          <motion.a
+            href={profile.linkedIn}
+            target="_blank"
+            rel="noopener noreferrer"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.4 }}
+            className="glass-dark rounded-2xl p-5 hover:border-cyan/50 transition-colors group"
+          >
+            <Linkedin size={18} className="text-cyan mb-3" />
+            <div className="text-xs font-mono text-cream/50 mb-1">LINKEDIN</div>
+            <div className="font-medium text-sm truncate">elmehdi-barjij</div>
+          </motion.a>
+
+          {/* GitHub */}
+          <motion.a
+            href={profile.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.5 }}
+            className="glass-dark rounded-2xl p-5 hover:border-lime/50 transition-colors group"
+          >
+            <Github size={18} className="text-lime mb-3" />
+            <div className="text-xs font-mono text-cream/50 mb-1">GITHUB</div>
+            <div className="font-medium text-sm truncate">elmehdibarjij</div>
+          </motion.a>
+
+          {/* CV téléchargeable (intégré dans la grille) */}
+          <motion.a
             href="/CV_Elmehdi.pdf"
             download="CV_Elmehdi_Barjij.pdf"
-            className="inline-flex items-center gap-3 px-6 py-3 rounded-full border-2 border-cream/20 hover:border-cream hover:bg-cream hover:text-ink transition-all font-medium text-sm"
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.6 }}
+            className="glass-dark rounded-2xl p-5 hover:border-coral/50 transition-colors group"
           >
-            <Download size={16} />
-            Télécharger mon CV
-          </a>
-        </motion.div>
+            <Download size={18} className="text-coral mb-3" />
+            <div className="text-xs font-mono text-cream/50 mb-1">MON CV</div>
+            <div className="font-medium text-sm">Télécharger le PDF</div>
+          </motion.a>
+        </div>
 
         {/* Footer */}
         <div className="mt-24 pt-8 border-t border-cream/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-mono text-cream/40">

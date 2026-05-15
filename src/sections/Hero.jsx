@@ -106,11 +106,13 @@ export default function Hero() {
             />
 
             {/* Avatar avec gradient */}
-            <div className="relative w-56 h-56 md:w-72 md:h-72 rounded-full overflow-hidden bg-gradient-to-br from-electric via-coral to-amber p-1 shadow-2xl shadow-electric/30">
-              <div className="w-full h-full rounded-full bg-cream flex items-center justify-center overflow-hidden">
-                <div className="w-full h-full bg-gradient-to-br from-electric/20 via-coral/20 to-amber/20 flex items-center justify-center font-display font-bold text-7xl md:text-8xl text-gradient">
-                  EB
-                </div>
+<div className="relative w-56 h-56 md:w-72 md:h-72 rounded-full overflow-hidden bg-gradient-to-br from-electric via-coral to-amber p-1 shadow-2xl shadow-electric/30">
+              <div className="w-full h-full rounded-full overflow-hidden bg-white group">
+                <img
+                  src="/ma_photo.jpg"
+                  alt="Elmehdi Barjij"
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                />
               </div>
             </div>
 

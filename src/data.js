@@ -3,6 +3,8 @@ export const profile = {
   title: 'Développeur IT & Administrateur Système',
   subtitle: 'Windows · Linux · Cloud',
   location: 'Orléans, France',
+  linkedIn: 'https://www.linkedin.com/in/elmehdi-barjij/',
+  github: 'https://github.com/mehdibarjij00-cmd',
   email: 'elmehdibarjij@gmail.com',
   phone: '+33 758 95 19 80',
   birth: '19/09/2002',
@@ -13,17 +15,28 @@ export const profile = {
 export const skills = [
   { name: 'WordPress', category: 'web', color: 'electric' },
   { name: 'HTML', category: 'web', color: 'coral' },
-  { name: 'CSS', category: 'web', color: 'cyan' },
+  { name: 'CSS/Tailwind', category: 'web', color: 'cyan' },
   { name: 'JavaScript', category: 'web', color: 'amber' },
   { name: 'Bootstrap', category: 'web', color: 'electric' },
   { name: 'React', category: 'web', color: 'cyan' },
-  { name: 'Node.js', category: 'web', color: 'lime' },
+  { name: 'Node.js', category: 'web', color: 'coral' },
   { name: 'Django', category: 'web', color: 'lime' },
-  { name: 'SQL', category: 'data', color: 'amber' },
-  { name: 'Hyper-V', category: 'infra', color: 'electric' },
+  { name: 'SQL', category: 'data', color: 'lime' },
+  { name: 'MongoDB', category: 'data', color: 'amber' },
+  {name: 'MySQL', category: 'data', color: 'cyan' },
+  {name: 'Git', category: 'tools', color: 'cyan' },
+  {name : 'phpmyadmin', category: 'tools', color: 'coral' },
+  { name: 'Linux', category: 'infra', color: 'electric' },
+  { name: 'Windows', category: 'infra', color: 'cyan' },
+  { name: 'Docker', category: 'infra', color: 'lime' },
+  { name: 'AWS', category: 'infra', color: 'coral' },
+  { name: 'VMware', category: 'infra', color: 'cyan' },
+  { name: 'PostgreSQL', category: 'data', color: 'electric' },
   { name: 'Virtualisation', category: 'infra', color: 'coral' },
+  {name: 'Debian', category: 'infra', color: 'cyan' },
   { name: 'SAGE 100', category: 'tools', color: 'amber' },
   { name: 'IT & Maintenance', category: 'tools', color: 'cyan' },
+  { name: 'Gestion de projet', category: 'tools', color: 'coral' },
 ]
 
 export const experiences = [
@@ -149,5 +162,5 @@ export const education = [
 export const languages = [
   { name: 'Arabe', level: 'Maternelle', percent: 100 },
   { name: 'Français', level: 'Courant', percent: 95 },
-  { name: 'Anglais', level: 'Courant', percent: 85 },
+  { name: 'Anglais', level: 'Courant', percent: 95 },
 ]
