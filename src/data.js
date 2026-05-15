@@ -108,7 +108,7 @@ export const experiences = [
 export const projects = [
   {
     name: 'ArenaLink',
-    description: 'Plateforme web moderne pour connecter les passionnés de sport. Interface fluide et expérience utilisateur soignée.',
+    description: 'Plateforme web moderne pour connecter les passionnés des jeux rapides . Interface fluide et expérience utilisateur soignée.',
     url: 'https://arenalink-client.onrender.com',
     stack: ['React', 'Node.js', 'Render'],
     color: 'from-amber to-coral',
