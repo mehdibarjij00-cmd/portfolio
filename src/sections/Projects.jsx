@@ -21,7 +21,7 @@ export default function Projects() {
             </h2>
           </div>
           <div className="text-sm text-ink/60 max-w-xs md:text-right">
-            Sélection de projets personnels et professionnels mis en ligne.
+            Une sélection de projets en ligne.
           </div>
         </motion.div>
 

@@ -24,7 +24,7 @@ export default function Contact() {
             <span className="text-gradient">ensemble.</span>
           </h2>
           <p className="mt-8 text-lg md:text-xl text-cream/60 max-w-xl mx-auto">
-            Une opportunité, un projet, ou juste envie d'échanger ? N'hésitez pas à me contacter.
+            Vous cherchez un alternant en informatique ? Appelez-moi ou écrivez-moi.
           </p>
         </motion.div>
 
@@ -105,7 +105,7 @@ export default function Contact() {
           >
             <Linkedin size={18} className="text-cyan mb-3" />
             <div className="text-xs font-mono text-cream/50 mb-1">LINKEDIN</div>
-            <div className="font-medium text-sm truncate">elmehdi-barjij</div>
+            <div className="font-medium text-sm truncate">elmehdi-barjij-2b5674253</div>
           </motion.a>
 
           {/* GitHub */}
@@ -121,7 +121,7 @@ export default function Contact() {
           >
             <Github size={18} className="text-lime mb-3" />
             <div className="text-xs font-mono text-cream/50 mb-1">GITHUB</div>
-            <div className="font-medium text-sm truncate">elmehdibarjij</div>
+            <div className="font-medium text-sm truncate">mehdibarjij00-cmd</div>
           </motion.a>
 
           {/* CV téléchargeable (intégré dans la grille) */}

@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { profile, languages } from '../data'
 
-const marqueeText = ['DEVELOPER', '★', 'SYSADMIN', '★', 'DEVOPS', '★', 'INFRASTRUCTURE', '★', 'CLOUD', '★']
+const marqueeText = ['WINDOWS', '★', 'LINUX', '★', 'SUPPORT IT', '★', 'INFRASTRUCTURE', '★', 'DÉVELOPPEMENT WEB', '★']
 
 export default function About() {
   return (
@@ -43,21 +43,21 @@ export default function About() {
             className="md:col-span-9 space-y-8"
           >
             <p className="text-2xl md:text-3xl font-display leading-tight">
-              Je suis <span className="text-gradient font-bold">Elmehdi</span>, développeur IT et administrateur système basé à Orléans. {profile.bio}
+              Je suis <span className="text-gradient font-bold">Elmehdi</span>, administrateur système et développeur web basé à Orléans. {profile.bio}
             </p>
 
             <div className="grid sm:grid-cols-3 gap-4 pt-4">
               <div className="p-5 rounded-2xl bg-white border-2 border-ink/10 hover:border-electric transition-colors group">
-                <div className="text-4xl font-display font-bold text-gradient">4+</div>
-                <div className="text-sm text-ink/60 mt-1">Années d'expérience</div>
+                <div className="text-4xl font-display font-bold text-gradient">2022</div>
+                <div className="text-sm text-ink/60 mt-1">Début en entreprise</div>
               </div>
               <div className="p-5 rounded-2xl bg-white border-2 border-ink/10 hover:border-coral transition-colors group">
-                <div className="text-4xl font-display font-bold text-coral">9</div>
-                <div className="text-sm text-ink/60 mt-1">Expériences pro</div>
+                <div className="text-4xl font-display font-bold text-coral">4</div>
+                <div className="text-sm text-ink/60 mt-1">Entreprises</div>
               </div>
               <div className="p-5 rounded-2xl bg-white border-2 border-ink/10 hover:border-amber transition-colors group">
                 <div className="text-4xl font-display font-bold text-amber">3</div>
-                <div className="text-sm text-ink/60 mt-1">Langues maîtrisées</div>
+                <div className="text-sm text-ink/60 mt-1">Langues parlées</div>
               </div>
             </div>
 

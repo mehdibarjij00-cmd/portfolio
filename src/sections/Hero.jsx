@@ -25,7 +25,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass mb-6"
           >
             <span className="w-2 h-2 rounded-full bg-lime animate-pulse" />
-            <span className="text-xs font-mono font-medium">Disponible pour de nouveaux projets</span>
+            <span className="text-xs font-mono font-medium">En recherche d'alternance · Disponible maintenant</span>
           </motion.div>
 
           <motion.h1
@@ -45,7 +45,7 @@ export default function Hero() {
             transition={{ delay: 0.6, duration: 0.6 }}
             className="mt-6 text-lg md:text-xl text-ink/70 max-w-xl leading-relaxed"
           >
-            <span className="font-semibold text-ink">Développeur IT</span> & <span className="font-semibold text-ink">Administrateur Système</span>. Je construis des solutions robustes — du serveur Linux à l'interface React.
+            <span className="font-semibold text-ink">Administrateur système</span> Windows et Linux, et <span className="font-semibold text-ink">développeur web</span>. Je cherche une alternance : 1 semaine à l'école, 3 semaines en entreprise.
           </motion.p>
 
           <motion.div
@@ -136,7 +136,7 @@ export default function Hero() {
               transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut', delay: 2 }}
               className="absolute top-1/2 -right-10 glass rounded-2xl px-3 py-2 shadow-xl"
             >
-              <div className="text-xs font-mono font-bold">☁️ DevOps</div>
+              <div className="text-xs font-mono font-bold">🪟 Windows</div>
             </motion.div>
           </div>
         </motion.div>

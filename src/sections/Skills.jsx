@@ -42,7 +42,7 @@ export default function Skills() {
             <span className="text-gradient">savoir-faire.</span>
           </h2>
           <p className="mt-6 text-lg text-cream/60">
-            Un éventail de technologies maîtrisées à travers années d'expérience terrain — du dev au sysadmin.
+            Les technologies que j'ai utilisées en entreprise, en formation et dans mes projets.
           </p>
         </motion.div>
 
