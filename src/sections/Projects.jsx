@@ -58,6 +58,12 @@ export default function Projects() {
                   {project.description}
                 </p>
 
+                {project.note && (
+                  <p className="text-sm text-ink/60 group-hover:text-white/90 mb-6 -mt-2 transition-colors">
+                    {project.note}
+                  </p>
+                )}
+
                 <div className="flex flex-wrap gap-2 mb-6">
                   {project.stack.map((tech) => (
                     <span

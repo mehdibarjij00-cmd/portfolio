@@ -118,6 +118,7 @@ export const projects = [
   {
     name: 'Plan Comptable',
     description: 'Application de gestion comptable pour PME : écritures, clients, factures en PDF, import et export Excel.',
+    note: 'Compte de test : demo / 123. Le site peut mettre une minute à démarrer.',
     url: 'https://git-plancomptable.onrender.com',
     stack: ['Python', 'Django', 'SQL'],
     color: 'from-cyan to-electric',
