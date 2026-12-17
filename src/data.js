@@ -110,6 +110,7 @@ export const projects = [
   {
     name: 'ArenaLink',
     description: 'Plateforme de mini-jeux multijoueurs en temps réel : salles de jeu, mode spectateur, chat écrit et vocal.',
+    note: 'Bouton « Essayer avec le compte démo » sur la page de connexion. Le site peut mettre une minute à démarrer.',
     url: 'https://arenalink-client.onrender.com',
     stack: ['Vue.js', 'Node.js', 'Socket.IO', 'PostgreSQL', 'Docker'],
     color: 'from-coral to-amber',
